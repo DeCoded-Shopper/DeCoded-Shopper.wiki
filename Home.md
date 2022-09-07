@@ -10,4 +10,10 @@ DeCode Shopper is a web application that users can register and login and add th
 
 ## High level overview
 
-### Sprint 1
+## Sprint 1
+
+### User stories
+
+1. Need to have Homepage
+* Populate the page with items from API
+
