@@ -41,3 +41,5 @@ US-4 | As a user, I can see the items on my cart in the wish-list.
 
 The user interacts with the shopping list user interface by providing inputs in the form of typing and pressing (sign up and logging in) and entering data into forms (username and password(s)). For each interaction or request made by the user, the front-end communicates with the back-end through a web-server and makes appropriate queries, depending on whether the query was successful or not, the back-end provides feedback to the front-end then shown to the user.
 
+![image](https://user-images.githubusercontent.com/70763506/189342961-63387820-0e6e-470e-a266-6cf084ec9845.png)
+
