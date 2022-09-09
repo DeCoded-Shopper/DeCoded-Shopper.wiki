@@ -43,3 +43,19 @@ The user interacts with the shopping list user interface by providing inputs in 
 
 ![image](https://user-images.githubusercontent.com/70763506/189342961-63387820-0e6e-470e-a266-6cf084ec9845.png)
 
+Activity diagram
+![image](https://user-images.githubusercontent.com/70763506/189345638-0d8b141e-a770-48dd-9ce2-2fa071d971ec.png)
+
+State machine diagram
+
+![image](https://user-images.githubusercontent.com/70763506/189345742-8599299a-8806-41ca-a266-49eea21954c9.png)
+
+Sequence diagram
+
+![image](https://user-images.githubusercontent.com/70763506/189345803-f3885b0f-7f22-42e9-a79c-b04a687fc642.png)
+
+
+
+
+
+
