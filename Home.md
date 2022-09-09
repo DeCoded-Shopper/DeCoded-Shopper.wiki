@@ -87,6 +87,7 @@ SINGO T — 08/17/2022
 Hype-Beast — 08/17/2022
 Greetings everyone.
 
+
 I was focused on watching videos on React JS and how it works, also researching on how to deal with creating a homepage (one of the user stories) using React JS, I didn't find solutions to the problem but I am still finding ways to deal with it.
 phidane — 08/18/2022
 I didn't manage to do much do but I am hoping to continue tomorrow I am still having a PC issue
@@ -94,6 +95,8 @@ SINGO T — 08/18/2022
 @everyone I edited the backlog and try to add necessary tasks
 Hype-Beast — 08/18/2022
 @everyone I've been looking at the configuration error that came to light when @SINGO T mentioned it and I was looking at ways to do Homepage.
+
+
 Gravy — 08/19/2022
 Didnt do anything project related today, but will hopefully tomorrow
 SINGO T — 08/19/2022
@@ -103,6 +106,8 @@ Greetings everyone, been focusing on the issue, I had mentioned yesterday and as
 phidane — 08/19/2022
 I didn't manage to do anything today and tomorrow I don't do school work 
 I will continue on Sunday
+
+
 SINGO T — 08/22/2022
 @everyone I set a new repository, please accept the invite if you haven't 🙏👍
 Hype-Beast — 08/22/2022
@@ -110,6 +115,8 @@ Hype-Beast — 08/22/2022
 phidane — 08/22/2022
 I haven't done much I managed to join the repo 
 My laptop should be fixed tomorrow so I will start working tomorrow
+
+
 Gravy — 08/23/2022
 Sorry guys for checking up late, so accepted github invitation, plan to ask when does everyone plan to meet soon so we can assign duties to complete since we only have 2 weeks
 Hype-Beast — 08/23/2022
@@ -121,6 +128,8 @@ I've begun with the project today, I still have some minor problems.
 SINGO T — 08/23/2022
 @everyone I added a circle ci badge
 Hype-Beast — 08/23/2022
+
+
 Can you be able to do so with the main branch?
 SINGO T — 08/24/2022
 @everyone I finally configured the repository with circle ci and codecov,  we all can start with the testing ams see the code coverage
@@ -142,6 +151,8 @@ Please do assign the task as "in progress" so we know who is dealing with what.
 phidane — 08/24/2022
 i did you must also do like wise
 Hype-Beast — 08/24/2022
+
+
 I will
 phidane — 08/25/2022
 i am done with the login and register page whats left is to navigate between them and also connecting to the database i will push as soon as i finish that
@@ -161,6 +172,8 @@ Hype-Beast — 08/25/2022
 Committing, pushing and pulling.
 Hype-Beast — 08/25/2022
 Can someone please do it in the meanwhile, am kinda occupied.
+
+
 Gravy — 08/26/2022
 Anyone thats free and can help me with pushing and pulling? So that I can start working on pages, also for the database, @⁨Khano Phidane⁩ suggested mysql and witsserver, if he feels confident about it im ok with that💯, but we obviously need to communicate and be explained on how to access the data tables also, for instance when we tried connecting to git we went on "decoded-shopping" instead of "decoded" which resulted in us losing a lot of time since we couldn't see other branches that we could've used to start working, i think it would be best we all be there when the database is implemented so we can decide what attributes to add and most importantly how it works, so we don't get confused and waste time trying to figure it out when we need to use it
 Hype-Beast — 08/26/2022
@@ -168,16 +181,13 @@ Hype-Beast — 08/26/2022
 I'll try to find a solution to the matter at hand
 SINGO T — 08/26/2022
 I was haven't done much
+
+
 Hype-Beast — 08/27/2022
 @everyone I was with @Gravy today and we managed to have code coverage that is at 15% currently and pushed it to main branch.
-SINGO T — 08/27/2022
-Which main branch
-Hype-Beast — 08/27/2022
-Image
-Gravy — 08/29/2022
-Image
 Ok guys (ROUGHLY) think this what our tables require for this sprint, do we want to assign who works on implementation of tables? Also feel free enquire about any attributes that might be missing
 So today me and @Hype-Beast met again, figured we were on the wrong repository the whole time💔, met with @SINGO T as well briefly, got the updated project files working and seen where we stand, intend to work on the homepage which I've assigned myself to on Taiga
+
 Gravy — 08/29/2022
 Here the List table, obviously the list_id would be first Primary Key
 phidane — 08/29/2022
@@ -190,12 +200,18 @@ SINGO T — 08/29/2022
 Please people that have assigned them selves to do front end please do so so that we can also implement other things 🙏 I will work on the database
 Hype-Beast — 08/29/2022
 Am sorry for not working on my part, been focusing on wrong things for quite some time. I'll do my part.
+
+
 Hype-Beast — 08/30/2022
 @everyone i have been working on the homepage task and having no luck with it so far but I am still gonna try and get some help with it.
+
+
 Hype-Beast — 08/31/2022
 @everyone, I have pulled from the main branch and have been trying to run the program but it gives me an error, today, I was focused on finding the solution to this problem but not appears. I will start working on a separate project to do Homepage then I'll ask for help to join it with the project.
 Gravy — 08/31/2022
 started with homepage
+
+
 phidane — 09/01/2022
 @Gravy and @Hype-Beast  who is doing homepage between you two because everyone seems to be doing homepage
 Gravy — 09/01/2022
@@ -208,11 +224,15 @@ phidane — 09/01/2022
 @Gravy  we don't have much time may you please be done before 1 tomorrow
 SINGO T — 09/01/2022
 @everyone I'm setting up the database
+
+
 Gravy — 09/02/2022
 Image
 Homepage, will push to my branch
 SINGO T — 09/02/2022
 @Gravy  The push went well, can you please go to git hub and copy the content of the Readme and replace your readme file with it so tbat we don't lose the continuous integration stuffs
+
+
 Hype-Beast — 09/05/2022
 @everyone, today I've been working on location and still trying to fix the issues that have are arising from the code. I also wanted to mention that the meeting is gonna be at 20:30 tomorrow.
 SINGO T — 09/05/2022
@@ -225,6 +245,8 @@ Hype-Beast — 09/05/2022
 Seems to be appearing on my side as well, @Gravy and @phidane, what is happening on your side when you run it?
 SINGO T — 09/05/2022
 I solved it i will push the working project now
+
+
 Gravy — 09/06/2022
 Guys I currently have loadshedding 
 Hype-Beast — 09/06/2022
@@ -239,6 +261,8 @@ phidane — 09/06/2022
 Yes
 Gravy — 09/06/2022
 Yup
+
+
 SINGO T — 09/07/2022
 I have just finished making the wishlist to work with tbe buttons on shopping list
 Can we all find time and make final touches with documentation and plans for presentation
