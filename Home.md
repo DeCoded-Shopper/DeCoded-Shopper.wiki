@@ -25,3 +25,14 @@ US-4 | As a user, there should be able to add items to the cart and view my cart
 
 </figure>
 
+<figure class="table">
+
+Identifier | User Acceptance Test
+-- | --
+US-1 | As a user, I can register my account and access things on the website.
+US-2 | Given that as a user, I have logged in, I will see number of items.
+US-3 | Given that as a user, I can add the items on homepage to my cart.
+US-4 | As a user, I can see the items on my cart in the wish-list.
+
+</figure>
+
