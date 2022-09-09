@@ -1,4 +1,4 @@
-Welcome to the DeCoded-Shopper wiki!
+* 1. * Welcome to the DeCoded-Shopper wiki!
 
 # Overview
 
@@ -43,6 +43,7 @@ The user interacts with the shopping list user interface by providing inputs in 
 
 ![image](https://user-images.githubusercontent.com/70763506/189342961-63387820-0e6e-470e-a266-6cf084ec9845.png)
 
+
 Activity diagram
 ![image](https://user-images.githubusercontent.com/70763506/189345638-0d8b141e-a770-48dd-9ce2-2fa071d971ec.png)
 
@@ -54,7 +55,21 @@ Sequence diagram
 
 ![image](https://user-images.githubusercontent.com/70763506/189345803-f3885b0f-7f22-42e9-a79c-b04a687fc642.png)
 
+Deployment Diagram
+
+![Depl](https://user-images.githubusercontent.com/101892631/189415489-5d6df553-26bd-4542-a9ee-d939bec7601c.png)
+
+Component Diagram
+
+![C](https://user-images.githubusercontent.com/101892631/189415827-15e921ea-9ccd-4706-ba6d-f09bfe99bbbb.png)
+
+Class Diagram
+
+![Class](https://user-images.githubusercontent.com/101892631/189416051-fa32cd65-2a70-4271-8fd3-5242a513eefa.png)
+
+
 #### Proof of scrum
+
 
 #### sprint planning 
 Date: 16 August 2022
