@@ -6,7 +6,7 @@ This project involves creating a web application where users can create and have
 
 ## DeCoded Shopper
 
-DeCode Shopper is a web application that users can register and login and add their location. Users can be able to view the product available on the web and add them to a wishlist and be able to view the wishlist.
+DeCoded Shopper is a web application that users can register, login and add their location. Users can be able to view the product available on the web and add them to a wish-list and be able to view the wish-list.
 
 ## High level overview
 
@@ -44,26 +44,26 @@ The user interacts with the shopping list user interface by providing inputs in 
 ![image](https://user-images.githubusercontent.com/70763506/189342961-63387820-0e6e-470e-a266-6cf084ec9845.png)
 
 
-Activity diagram
+**## Activity diagram**
 ![image](https://user-images.githubusercontent.com/70763506/189345638-0d8b141e-a770-48dd-9ce2-2fa071d971ec.png)
 
-State machine diagram
+**## State machine diagram**
 
 ![image](https://user-images.githubusercontent.com/70763506/189345742-8599299a-8806-41ca-a266-49eea21954c9.png)
 
-Sequence diagram
+**## Sequence diagram**
 
 ![image](https://user-images.githubusercontent.com/70763506/189345803-f3885b0f-7f22-42e9-a79c-b04a687fc642.png)
 
-Deployment Diagram
+## **Deployment Diagram**
 
 ![Depl](https://user-images.githubusercontent.com/101892631/189415489-5d6df553-26bd-4542-a9ee-d939bec7601c.png)
 
-Component Diagram
+**## Component Diagram**
 
 ![C](https://user-images.githubusercontent.com/101892631/189415827-15e921ea-9ccd-4706-ba6d-f09bfe99bbbb.png)
 
-Class Diagram
+**## Class Diagram**
 
 ![Class](https://user-images.githubusercontent.com/101892631/189416051-fa32cd65-2a70-4271-8fd3-5242a513eefa.png)
 
@@ -73,43 +73,36 @@ Class Diagram
 
 #### sprint planning 
 Date: 16 August 2022
-we met our client Rotondwa he briefed us about the project in general what he is expecting from user this sprint he gave us different user stories to complete before the end of the sprint 
+* We met our client, Mr Rotondwa he briefed us about the project, what he is expecting from the group and for sprint 1, he gave us different user stories to complete before the end of the sprint.
 #### daily Scrum
 Hype-Beast — 08/15/2022
-😅 that's one way to make an entrance.
-phidane — 08/16/2022
-Today we set up the github rep and tigia to keep track of the backlog 
+* Group introduction.
+
+Phidane — 08/16/2022
+* Today we set up the github rep and tigia to keep track of the backlog 
 Tomorrow we will push into git in order to start the project
 Hype-Beast — 08/16/2022
-Greetings everyone. 
-
-Today, we met the client and received our user stories for this sprint. 
-
-Today was focused on research regarding the library that should be used which is React JS and as well as Taiga and Circle CI.
+* Meeting of client and discussing about using Taiga, Circle CI, CodeCov and Github for the sprint
 SINGO T — 08/16/2022
-Greetings.
-
-Today I added user stories to Taiga.
+* Added user stories
 Gravy — 08/16/2022
-Today I met the group as well client, familiarized myself with user stories, accepted invites for github repo and Taiga, tomorrow plan to learn about React and where to start
-phidane — 08/17/2022
-Singo and I tried to push to git today I left him in the process 
-Tomorrow I will continue pushing and choose one user story to start working on it
+Meeting the client and finding out about the user stories, researching on the platforms that are to be used.
+
+Phidane — 08/17/2022
+* Singo and I tried to push to git today I left him in the process 
+* Tomorrow I will continue pushing and choose one user story to start working on it
 Gravy — 08/17/2022
-Today I checked out React roughly,  tomorrow intend to communicate with everyone else to see where we can start and how we progress further
+* Today I checked out React roughly,  tomorrow intend to communicate with everyone else to see where we can start and how we progress further
 SINGO T — 08/17/2022
-@everyone I finally managed to make a initial push under the branch named singo
+* @everyone I finally managed to make a initial push under the branch named Singo
 Hype-Beast — 08/17/2022
-Greetings everyone.
-
-
-I was focused on watching videos on React JS and how it works, also researching on how to deal with creating a homepage (one of the user stories) using React JS, I didn't find solutions to the problem but I am still finding ways to deal with it.
-phidane — 08/18/2022
-I didn't manage to do much do but I am hoping to continue tomorrow I am still having a PC issue
+* Researching about React JS and how it works, also finding ways to deal with creating a homepage (one of the user stories) using React JS, I didn't find solutions to the problem but I am still finding ways to deal with it.
+Phidane — 08/18/2022
+* I didn't manage to do much do but I am hoping to continue tomorrow I am still having a PC issue
 SINGO T — 08/18/2022
-@everyone I edited the backlog and try to add necessary tasks
+* @everyone I edited the backlog and try to add necessary tasks
 Hype-Beast — 08/18/2022
-@everyone I've been looking at the configuration error that came to light when @SINGO T mentioned it and I was looking at ways to do Homepage.
+* @everyone I've been looking at the configuration error that came to light when @SINGO T mentioned it and I was looking at ways to do Homepage.
 
 
 Gravy — 08/19/2022
@@ -287,10 +280,10 @@ Hype-Beast — 09/07/2022
 Ohk I will do so, sorry for not communicating for the past day @everyone, I have been busy with other matters outside of the project.
 
 #### sprint review
-we met with the client and showed him the work we did for this sprint
+* we met with the client and showed him the work we did for this sprint
 ####  sprint retrospective
-we met and talk about issue of peoples lack of communication and the problems of pushing in time the other problems of people not doing there work in time 
+we met and discussed about issues regarding lack of communication when dealing with an issue and the problems of time management, the other problems that were raised are of people not doing their work in time.
 
 #### backlog refinement 
-we must and change the backlog with respect to the new user stories that we were given 
+we must change the backlog with respect to the new user stories that we were given. We are dividing the tasks by sprints.
 
