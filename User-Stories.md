@@ -1,0 +1,12 @@
+### User stories
+
+<h4><strong>Sprint 1: User Story</strong></h4><figure class="table">
+
+Identifier | User Story
+-- | --
+US-1 | As a user, I should be able to create an account.
+US-2 | As a user, I should be able to see the page with different items.
+US-3 | As a user, I should be able to show my location for delivery.
+US-4 | As a user, there should be able to add items to the cart and view my cart.
+
+</figure>
