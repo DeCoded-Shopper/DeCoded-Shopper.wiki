@@ -57,3 +57,8 @@ The user interacts with the shopping list user interface by providing inputs in 
 
 ## User case
 
+![erd](https://user-images.githubusercontent.com/101892631/192810571-65897caa-fc37-49dc-a46c-768098db97bc.png)
+
+Proof of Scrum
+
+
