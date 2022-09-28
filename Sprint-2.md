@@ -66,3 +66,49 @@ The user interacts with the shopping list user interface by providing inputs in 
 Proof of Scrum
 
 07/09/2022
+
+Singo raised the point of having finished making the wish-list buttons to work and finished documentation. Sizwe suggested the usage of firebase as a database which everyone agreed upon.
+
+08/09/2022
+
+We had a meeting with the client and he reflected to us on what lacked on the website and what he was impressed with.
+
+09/09/2022
+
+Sizwe was dealing with firebase database and had some issues that appeared.
+
+10/09/2022
+
+Singo, Mohammed and Khano researched about firebase to assist Sizwe with the issue that had arisen. A solution wasn't found by then.
+
+11/09/2022
+
+Khano suggested focusing on doing other parts that didn't require database for the time being.
+
+13/09/2022
+
+Mohammed had started with the search functionality. Singo had been implementing testing for the website.
+
+15/09/2022
+
+Singo and Khano were able to implement background color and pictures to have circular edges.
+
+19/09/2022
+
+Mohammed was able to make search functionality to work. Database was still a problem with Sizwe.
+
+20/09/2022
+
+Sizwe was implementing diagrams that were missing in sprint 1 into sprint 2.
+
+22/09/2022
+
+Sizwe was able to make database work for his own branch but testing in Singo's case was failing so they had to hold and not push it to main.
+
+25/09/2022
+
+Singo acquired access to the database.
+
+26/09/2022
+
+Mohammed focused on categories user story while Sizwe was trying to do a landing page after registering a user.
