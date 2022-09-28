@@ -79,8 +79,7 @@ Hype-Beast — 08/15/2022
 * Group introduction.
 
 Phidane — 08/16/2022
-* Today we set up the github rep and tigia to keep track of the backlog 
-Tomorrow we will push into git in order to start the project
+Taiga and Github setup.
 Hype-Beast — 08/16/2022
 * Meeting of client and discussing about using Taiga, Circle CI, CodeCov and Github for the sprint
 SINGO T — 08/16/2022
@@ -96,7 +95,7 @@ Gravy — 08/17/2022
 SINGO T — 08/17/2022
 * @everyone I finally managed to make a initial push under the branch named Singo
 Hype-Beast — 08/17/2022
-* Researching about React JS and how it works, also finding ways to deal with creating a homepage (one of the user stories) using React JS, I didn't find solutions to the problem but I am still finding ways to deal with it.
+* Researching about React JS, finding ways to deal with creating a homepage (one of the user stories) using React JS, I didn't find solutions to the problem but I am still finding ways to deal with it.
 Phidane — 08/18/2022
 * I didn't manage to do much do but I am hoping to continue tomorrow I am still having a PC issue
 SINGO T — 08/18/2022
@@ -108,7 +107,7 @@ Hype-Beast — 08/18/2022
 Gravy — 08/19/2022
 Didnt do anything project related today, but will hopefully tomorrow
 SINGO T — 08/19/2022
-@everyone today I was doing research on the componets we need
+@everyone today I was doing research on the components we need
 Hype-Beast — 08/19/2022
 Greetings everyone, been focusing on the issue, I had mentioned yesterday and asked help from another group leader, I haven't reached a solution to this problem so am gonna be focusing on that tomorrow.
 phidane — 08/19/2022
@@ -119,11 +118,9 @@ I will continue on Sunday
 SINGO T — 08/22/2022
 @everyone I set a new repository, please accept the invite if you haven't 🙏👍
 Hype-Beast — 08/22/2022
-@everyone I haven't done much on the project but research about the user story of homepage.
+@everyone I researched about the user story of homepage.
 phidane — 08/22/2022
-I haven't done much I managed to join the repo 
-My laptop should be fixed tomorrow so I will start working tomorrow
-
+I managed to join the repo 
 
 Gravy — 08/23/2022
 Sorry guys for checking up late, so accepted github invitation, plan to ask when does everyone plan to meet soon so we can assign duties to complete since we only have 2 weeks
@@ -154,14 +151,12 @@ Owww ohk I'll try to focus on something else.
 phidane — 08/24/2022
 you can continue on the home page
 Hype-Beast — 08/24/2022
-Ohk
 Please do assign the task as "in progress" so we know who is dealing with what.
 phidane — 08/24/2022
 i did you must also do like wise
 Hype-Beast — 08/24/2022
-
-
 I will
+
 phidane — 08/25/2022
 i am done with the login and register page whats left is to navigate between them and also connecting to the database i will push as soon as i finish that
 SINGO T — 08/25/2022
@@ -183,7 +178,7 @@ Can someone please do it in the meanwhile, am kinda occupied.
 
 
 Gravy — 08/26/2022
-Anyone thats free and can help me with pushing and pulling? So that I can start working on pages, also for the database, @⁨Khano Phidane⁩ suggested mysql and witsserver, if he feels confident about it im ok with that💯, but we obviously need to communicate and be explained on how to access the data tables also, for instance when we tried connecting to git we went on "decoded-shopping" instead of "decoded" which resulted in us losing a lot of time since we couldn't see other branches that we could've used to start working, i think it would be best we all be there when the database is implemented so we can decide what attributes to add and most importantly how it works, so we don't get confused and waste time trying to figure it out when we need to use it
+Anyone that's free and can help me with pushing and pulling? So that I can start working on pages, also for the database, @⁨Khano Phidane⁩ suggested mysql and wits-server, if he feels confident about it I'm ok with that💯, but we obviously need to communicate and be explained on how to access the data tables also, for instance when we tried connecting to git we went on "decoded-shopping" instead of "decoded" which resulted in us losing a lot of time since we couldn't see other branches that we could've used to start working, i think it would be best we all be there when the database is implemented so we can decide what attributes to add and most importantly how it works, so we don't get confused and waste time trying to figure it out when we need to use it
 Hype-Beast — 08/26/2022
 @everyone I have been trying to implement layouts but can't get it to work.
 I'll try to find a solution to the matter at hand
