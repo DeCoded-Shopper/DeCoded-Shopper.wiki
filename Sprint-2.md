@@ -26,32 +26,32 @@ US-5 | As a user, you can be able to see the match of the background color which
 
 </figure>
 
-#### High Level Architecture
+## High Level Architecture
 
 The user interacts with the shopping list user interface by providing inputs in the form of typing and pressing (sign up and logging in), the user's data is saved onto the firebase database and they can do remember the password whenever they want to login. A user can search for a product and can also connect with other users'.
 
 ![High_Level_Architecture drawio](https://user-images.githubusercontent.com/101892631/192809848-b899dcac-d306-4b02-956d-86e7aa09701e.png)
 
-**## Activity diagram**
+## Activity diagram
 ![image](https://user-images.githubusercontent.com/70763506/189345638-0d8b141e-a770-48dd-9ce2-2fa071d971ec.png)
 
-**## State machine diagram**
+## State Machine diagram
 
 ![image](https://user-images.githubusercontent.com/70763506/189345742-8599299a-8806-41ca-a266-49eea21954c9.png)
 
-**## Sequence diagram**
+## Sequence diagram
 
 ![image](https://user-images.githubusercontent.com/70763506/189345803-f3885b0f-7f22-42e9-a79c-b04a687fc642.png)
 
-## **Deployment Diagram**
+## Deployment Diagram
 
 ![Depl](https://user-images.githubusercontent.com/101892631/189415489-5d6df553-26bd-4542-a9ee-d939bec7601c.png)
 
-**## Component Diagram**
+## Component Diagram
 
 ![C](https://user-images.githubusercontent.com/101892631/189415827-15e921ea-9ccd-4706-ba6d-f09bfe99bbbb.png)
 
-**## Class Diagram**
+## Class Diagram
 
 ![Class](https://user-images.githubusercontent.com/101892631/189416051-fa32cd65-2a70-4271-8fd3-5242a513eefa.png)
 
@@ -59,10 +59,9 @@ The user interacts with the shopping list user interface by providing inputs in 
 
 ![User_Case](https://user-images.githubusercontent.com/101892631/192811148-96d32b04-10d2-4d48-ac51-68d63fca07f3.jpeg)
 
-##ERD diagram
+## ERD diagram
 
 ![erd](https://user-images.githubusercontent.com/101892631/192811993-dd92d3f6-ab87-4be1-bf50-b4f36c461f89.png)
 
 Proof of Scrum
-
 
