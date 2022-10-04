@@ -2,7 +2,7 @@ Requirement Analysis
 
 User Stories
 
-<h4><strong>Sprint 1: User Story</strong></h4><figure class="table">
+<h4><strong>Sprint 2: User Story</strong></h4><figure class="table">
 
 Identifier | User Story
 -- | --
