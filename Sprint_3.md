@@ -36,3 +36,21 @@ US-5 |
 
 </figure>
 
+## Proof of Scrum
+
+Sprint Planning
+
+Date: 29 September 2022
+
+* We met our client, Mr Rotondwa and he briefed us about the project, what he is expecting from the group, what he has been impressed with regarding previous sprints and also what he expects for sprint 3. He gave us 5 user stories to complete before the 11th of October.
+
+### Daily Scrum
+
+29/09/2022
+
+We had a sprint retrospective about what had to be changed for better progress regarding the group and what we lacked in the previous sprint, which lead to us losing grades.
+
+30/09/2022
+
+Issuing out user stories to all the group members.
+
