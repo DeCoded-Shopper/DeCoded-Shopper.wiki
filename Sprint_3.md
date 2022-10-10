@@ -8,7 +8,7 @@ DeCoded Shopper is a web application where users can register, login and be able
 
 # **High level overview**
 
-### Sprint 2
+### Sprint 3
 
 **User stories**
 
