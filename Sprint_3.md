@@ -54,3 +54,34 @@ We had a sprint retrospective about what had to be changed for better progress r
 
 Issuing out user stories to all the group members.
 
+2/10/2022
+
+Singo and Khano researched about firebase database so that they can implement more products rather than the limited amount of 20.
+
+3/10/2022
+
+Mohammed started his user story of centering products on wish-list and was able to finish it on that very day.
+
+4/10/2022
+
+Singo and Khano started looking into the user story of recommendation.
+
+5/10/2022
+
+Mohammed and Sizwe tried finding solutions to finding the total of the products' prices on wish-list. Mohammed added icons for removing an item and a button for removing all items.
+
+7/10/2022
+
+Singo and Khano were researching on testing and finding ways to balance the user stories with test cases.
+
+8/10/2022
+
+Mohammed implemented the logout button.
+
+9/10/2022
+
+Sizwe has been researching and implementing possible solutions with the issue of summation on wish-list but ended up raising the point of it being an issue on Taiga.
+
+10/10/2022
+
+Sizwe and Mohammed were trying to implement the summation issue together, Sizwe focused on documenting data that appeared.
