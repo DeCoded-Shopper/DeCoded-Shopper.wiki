@@ -28,11 +28,11 @@ US-5 | As a user, I can see recommendations on my account of items that are with
 
 Identifier | User Acceptance Test
 -- | --
-US-1 | 
-US-2 | 
-US-3 | 
-US-4 | 
-US-5 | 
+US-1 | As a user, I want to limit the product's prices to what I want to afford.
+US-2 | As a user, I should be able to remove an item that aren't within my favor.
+US-3 | As a user, I should be able to remove all items and start choosing new items.
+US-4 | As a user, I can see the products centered on the wish-list page.
+US-5 | As a user, I am given the awareness that items, I like are shown more.
 
 </figure>
 
