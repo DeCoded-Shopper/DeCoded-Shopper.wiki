@@ -21,7 +21,7 @@ Identifier | User Acceptance Test
 US-1 | Given that I am a registered user that has signed in to the website, I can be able to login.
 US-2 | Given that I am a user who has logged in and should reach the landing page.
 US-3 | Given that I am a user when I am on the home page, I can be able to search, go to profile and go to wish-list.
-US-4 | Given that I am a registered user that has logged in to the website and I can be able to see wish-list with the items that the user has added as their favourite.
+US-4 | Given that I am a registered user that has logged in to the website and I can be able to see wish-list with the items that the user has added as their favorite.
 US-5 | As a user, you can be able to see the match of the background color which is grey with the products and see the images as circular rather than squares overlapping.
 
 </figure>
@@ -112,3 +112,9 @@ Singo acquired access to the database.
 26/09/2022
 
 Mohammed focused on categories user story while Sizwe was trying to do a landing page after registering a user.
+
+Sprint review
+* The client and the group had a meeting on the 29 of September due to the client being occupied on the day of presentation, the client was impressed with the work done.
+
+Sprint retrospective
+* The group members met and discussed on WhatsApp on the 29 of September to discuss about the issues that were happening during sprint 2. It was discussed on solutions to this issue of communication and not having common ground as members of the same group.
