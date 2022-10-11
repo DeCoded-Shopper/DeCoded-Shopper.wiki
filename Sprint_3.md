@@ -36,6 +36,33 @@ US-5 | As a user, I am given the awareness that items, I like are shown more.
 
 </figure>
 
+## High Level Architecture
+
+The shopping list user interface provides buttons and input forms which allow the user to register and log into the webpages and the database. Important information is kept (such as password, email, full name and phone number) so that it is easy to resend the information to the user and also them remembering their details.  For each interaction or request made by the user, the front-end communicates with the back-end through a firebase database and makes appropriate queries, depending on whether the query was successful or not, the back-end provides feedback to the front-end by showing the new page or rather staying on that page.
+
+![HighLevelArchitecture](https://user-images.githubusercontent.com/101892631/195177794-65e3240d-e803-4b46-bcbd-9eb93fc136bf.png)
+
+## Activity Diagram
+
+![Activity_Diagram](https://user-images.githubusercontent.com/101892631/195178488-395b8d1c-59d3-484a-98e2-8e91e0c6af2c.png)
+
+## State Machine Diagram
+
+![Statemachine](https://user-images.githubusercontent.com/101892631/195178682-10ac129f-6c56-4b85-8e12-d581807d8a63.png)
+
+## Sequence Diagram
+
+![Sequence_Diagram](https://user-images.githubusercontent.com/101892631/195178770-d7ab3f47-2032-485d-a575-4eb876e51c7c.png)
+
+## Deployment Diagram
+
+![DeploymentDiagram](https://user-images.githubusercontent.com/101892631/195179290-af0c8938-0448-4b9f-8fe5-97bf0ac86c6b.png)
+
+## Component Diagram
+
+![DBdiagram](https://user-images.githubusercontent.com/101892631/195179628-ec033a40-8e4d-4312-822c-4799360d4623.png)
+
+
 ## Proof of Scrum
 
 Sprint Planning
