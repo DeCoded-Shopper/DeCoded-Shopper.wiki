@@ -111,4 +111,8 @@ Sizwe has been researching and implementing possible solutions with the issue of
 
 10/10/2022
 
-Sizwe and Mohammed were trying to implement the summation issue together, Sizwe focused on documenting data that appeared.
+Singo, Khano and Mohammed were trying to implement the summation issue together, Sizwe focused on documenting data that was present. Singo and khano finished all user stories.
+
+11/10/2022
+
+Singo and Khano focused on testing.
