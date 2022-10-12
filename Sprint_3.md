@@ -65,7 +65,7 @@ The shopping list user interface provides buttons and input forms which allow th
 
 ## Proof of Scrum
 
-###Sprint Planning
+### Sprint Planning
 
 Date: 29 September 2022
 
@@ -117,14 +117,14 @@ Singo, Khano and Mohammed were trying to implement the summation issue together,
 
 Singo and Khano focused on testing.
 
-###sprint review
+### sprint review
 
 we met with the client on the 11/10/2022 and showed him the progress we have made on the project
 
-###sprint retrospective
+### sprint retrospective
 
 we met and spoke on the thing we could improve on our last sprint and we decided that we need to do the work on time as the exams are about to start and this is the last sprint
 
-###backlog refinement
+### backlog refinement
 
 we met and make some changes in the backlog to the in coming sprint
