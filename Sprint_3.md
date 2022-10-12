@@ -18,8 +18,8 @@ Identifier | User Story
 -- | --
 US-1 | As a user, I can be able to see the total price of items on wish-list.
 US-2 | As a user, I can be able to remove an item on wish-list that, I don't want.
-US-3 | As a user, I should be able to remove all items on wish-list.
-US-4 | As a user, I want to be able to center the products on wish-list.
+US-3 | As a user, I should be able to clear all items on wish-list.
+US-4 | As a user, I want to be able to go back to the home page.
 US-5 | As a user, I can see recommendations on my account of items that are within my interest.
 
 </figure>
@@ -28,11 +28,11 @@ US-5 | As a user, I can see recommendations on my account of items that are with
 
 Identifier | User Acceptance Test
 -- | --
-US-1 | As a user, I want to limit the product's prices to what I want to afford.
-US-2 | As a user, I should be able to remove an item that aren't within my favor.
-US-3 | As a user, I should be able to remove all items and start choosing new items.
-US-4 | As a user, I can see the products centered on the wish-list page.
-US-5 | As a user, I am given the awareness that items, I like are shown more.
+US-1 | Given I have items on the wish-list i must be able to see their total cost when i enter the wish list.
+US-2 | Given their are items items in the wish-list i must be able to remove them when i click remove button.
+US-3 | Given the wish-list has items i must be able to clear them all when i click the clear all button.
+US-4 | Given i am at another screen i must be able to go back to home screen when i click on the name of the site.
+US-5 | Given i am a returning user i must be able to see recommendation of item when i log in.
 
 </figure>
 
@@ -65,7 +65,7 @@ The shopping list user interface provides buttons and input forms which allow th
 
 ## Proof of Scrum
 
-Sprint Planning
+###Sprint Planning
 
 Date: 29 September 2022
 
@@ -116,3 +116,15 @@ Singo, Khano and Mohammed were trying to implement the summation issue together,
 11/10/2022
 
 Singo and Khano focused on testing.
+
+###sprint review
+
+we met with the client on the 11/10/2022 and showed him the progress we have made on the project
+
+###sprint retrospective
+
+we met and spoke on the thing we could improve on our last sprint and we decided that we need to do the work on time as the exams are about to start and this is the last sprint
+
+###backlog refinement
+
+we met and make some changes in the backlog to the in coming sprint
