@@ -62,7 +62,6 @@ The shopping list user interface provides buttons and input forms which allow th
 
 ![DBdiagram](https://user-images.githubusercontent.com/101892631/195179628-ec033a40-8e4d-4312-822c-4799360d4623.png)
 
-
 ## Proof of Scrum
 
 ### Sprint Planning
@@ -119,12 +118,12 @@ Singo and Khano focused on testing.
 
 ### sprint review
 
-we met with the client on the 11/10/2022 and showed him the progress we have made on the project
+We met with the client on the 11/10/2022 and showed him the progress we have made on the project, he showed being impressed with the work done.
 
 ### sprint retrospective
 
-we met and spoke on the thing we could improve on our last sprint and we decided that we need to do the work on time as the exams are about to start and this is the last sprint
+we met and spoke on the topic of things that we could improve on for our last sprint and we came to the decision of working on time.
 
 ### backlog refinement
 
-we met and make some changes in the backlog to the in coming sprint
+we met and made some changes in the backlog to the in coming sprint
