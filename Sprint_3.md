@@ -62,6 +62,14 @@ The shopping list user interface provides buttons and input forms which allow th
 
 ![DBdiagram](https://user-images.githubusercontent.com/101892631/195179628-ec033a40-8e4d-4312-822c-4799360d4623.png)
 
+
+![189416051-fa32cd65-2a70-4271-8fd3-5242a513eefa](https://user-images.githubusercontent.com/101892631/195902618-3f23a6d4-3e80-4190-b769-3579ea493c8c.png)
+
+![192811148-96d32b04-10d2-4d48-ac51-68d63fca07f3](https://user-images.githubusercontent.com/101892631/195902625-4419c889-b504-4930-a057-4e5da9ffa108.jpeg)
+
+![192811993-dd92d3f6-ab87-4be1-bf50-b4f36c461f89](https://user-images.githubusercontent.com/101892631/195902639-3aec3cdb-e3a3-4e21-9a3e-2d473dd02606.png)
+
+
 ## Proof of Scrum
 
 ### Sprint Planning
