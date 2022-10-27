@@ -5,3 +5,34 @@ The shopping list website is a website application that allows a user to shop fo
 DeCoded Shopper is a website where users can register, login and be able to add products to their wish-list. Users have a profile page, can logout out of the website and can be able to see the total price of the items on wish-list, the user can also remove all items or an item on the wishlist at will and also see their prices on the products page before adding them.
 
 ## High level overview
+
+### **User stories**
+
+### Sprint 4: User Story 
+
+<figure class="table">
+
+Identifier | User Story
+-- | --
+US-1 | As a user,
+US-2 | As a user,
+US-3 | As a user,
+
+</figure>
+
+### User Acceptance Test
+
+<figure class = "table">
+
+Identifier | User Acceptance Test
+-- | --
+US-1 | Given I have items on the wish-list i must be able to see their total cost when i enter the wish list.
+US-2 | Given their are items items in the wish-list i must be able to remove them when i click remove button.
+US-3 | Given the wish-list has items i must be able to clear them all when i click the clear all button.
+
+</figure>
+
+## High Level Architecture
+
+The shopping list user interface provides buttons and input forms which allow the user to register and log into the webpages and the database. Important information is kept (such as password, email, full name and phone number) so that it is easy to resend the information to the user and also them remembering their details.  For each interaction or request made by the user, the front-end communicates with the back-end through a firebase database and makes appropriate queries, depending on whether the query was successful or not, the back-end provides feedback to the front-end by showing the new page or rather staying on that page.
+
