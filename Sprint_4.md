@@ -14,9 +14,9 @@ DeCoded Shopper is a website where users can register, login and be able to add 
 
 Identifier | User Story
 -- | --
-US-1 | As a user,
-US-2 | As a user,
-US-3 | As a user,
+US-1 | As a user,i must be able to see price when i am in the home page
+US-2 | As a user,i must be able to see short products name in the wishlist
+US-3 | As a user,i must be able to see centred names in the wishlist 
 
 </figure>
 
@@ -26,9 +26,9 @@ US-3 | As a user,
 
 Identifier | User Acceptance Test
 -- | --
-US-1 | Given I have items on the wish-list i must be able to see their total cost when i enter the wish list.
-US-2 | Given their are items items in the wish-list i must be able to remove them when i click remove button.
-US-3 | Given the wish-list has items i must be able to clear them all when i click the clear all button.
+US-1 | Given I am in the home page i must be able to see the price of item when i am shopping.
+US-2 | Given that their item int the wish-list i must be able to see shorter names when i am checking.
+US-3 | Given the wish-list has items the names of the items must be centred when i am checking.
 
 </figure>
 
