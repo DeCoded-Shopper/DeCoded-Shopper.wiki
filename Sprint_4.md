@@ -65,6 +65,11 @@ The shopping list user interface provides buttons and input forms which allow th
 
 ![Diagram6](https://user-images.githubusercontent.com/101892631/198408208-fd741318-b40e-4013-a794-9550dc66ecb8.png)
 
+### ERD Diagram
+***
+![ERD Diagram](https://user-images.githubusercontent.com/101892631/198574460-b3a19549-a2c2-4312-b7b6-2ca447ef1ae7.png)
+
+
 ## <u> <b> Proof of Scrum </b> </u>
 
 ### <u> Sprint Planning </u>
