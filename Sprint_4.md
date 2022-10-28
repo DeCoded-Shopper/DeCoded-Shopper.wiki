@@ -45,6 +45,11 @@ The shopping list user interface provides buttons and input forms which allow th
 
 ![Diagram2](https://user-images.githubusercontent.com/101892631/198408077-c5572191-360b-42d5-a1be-f7d0ce653e25.png)
 
+### State Machine Diagram
+***
+
+![State](https://user-images.githubusercontent.com/101892631/198581393-33594715-3ae9-4e54-a85d-80d3209eddc4.png)
+
 ### Sequence Diagram
 ***
 
@@ -59,6 +64,11 @@ The shopping list user interface provides buttons and input forms which allow th
 ***
 
 ![Diagram5](https://user-images.githubusercontent.com/101892631/198408180-e5ace7cc-f5b5-4822-aae0-62b5d6d2860f.png)
+
+### Class Diagram
+***
+
+![Class_Diagram](https://user-images.githubusercontent.com/101892631/198581138-634e9a25-f161-44fb-a62c-2a90e7481ad3.png)
 
 ### User case
 ***
