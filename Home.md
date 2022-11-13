@@ -1,4 +1,4 @@
-* 1. * Welcome to the DeCoded-Shopper wiki!
+<h1 align = "center"> Welcome to the DeCoded-Shopper wiki! </h3>
 
 # Overview
 
@@ -8,13 +8,18 @@ This project involves creating a web application where users can create and have
 
 DeCoded Shopper is a web application that users can register, login and add their location. Users can be able to view the product available on the web and add them to a wish-list and be able to view the wish-list.
 
-## High level overview
+<h2> High Level Overview </h2>
 
-## Sprint 1
+<h2> Sprint 1 </h2>
 
-### User stories
+<h2> User Stories </h2>
 
-<h4><strong>Sprint 1: User Story</strong></h4><figure class="table">
+<h4>
+<strong>
+Sprint 1: User Story
+</strong>
+</h4>
+<figure class="table">
 
 Identifier | User Story
 -- | --
@@ -36,43 +41,43 @@ US-4 | As a user, I can see the items on my cart in the wish-list.
 
 </figure>
 
-
-#### High Level Architecture
+<h2> High Level Architecture </h2>
 
 The user interacts with the shopping list user interface by providing inputs in the form of typing and pressing (sign up and logging in) and entering data into forms (username and password(s)). For each interaction or request made by the user, the front-end communicates with the back-end through a web-server and makes appropriate queries, depending on whether the query was successful or not, the back-end provides feedback to the front-end then shown to the user.
 
 ![image](https://user-images.githubusercontent.com/70763506/189342961-63387820-0e6e-470e-a266-6cf084ec9845.png)
 
 
-**## Activity diagram**
+<h2> Activity diagram </h2>
 ![image](https://user-images.githubusercontent.com/70763506/189345638-0d8b141e-a770-48dd-9ce2-2fa071d971ec.png)
 
-**## State machine diagram**
+<h2> State machine diagram </h2>
 
 ![image](https://user-images.githubusercontent.com/70763506/189345742-8599299a-8806-41ca-a266-49eea21954c9.png)
 
-**## Sequence diagram**
+<h2> Sequence diagram </h2>
 
 ![image](https://user-images.githubusercontent.com/70763506/189345803-f3885b0f-7f22-42e9-a79c-b04a687fc642.png)
 
-## **Deployment Diagram**
+<h2> Deployment Diagram </h2>
 
 ![Depl](https://user-images.githubusercontent.com/101892631/189415489-5d6df553-26bd-4542-a9ee-d939bec7601c.png)
 
-**## Component Diagram**
+<h2> Component Diagram </h2>
 
 ![C](https://user-images.githubusercontent.com/101892631/189415827-15e921ea-9ccd-4706-ba6d-f09bfe99bbbb.png)
 
-**## Class Diagram**
+<h2> Class Diagram </h2>
 
 ![Class](https://user-images.githubusercontent.com/101892631/189416051-fa32cd65-2a70-4271-8fd3-5242a513eefa.png)
 
 
-#### Proof of scrum
+<h2 align = "center"> Proof of scrum </h2>
 
+<h2> Sprint Planning </h2>
 
-#### sprint planning 
-Date: 16 August 2022
+<p align="center"> Date: 16 August 2022 </p>
+
 * We met our client, Mr Rotondwa he briefed us about the project, what he is expecting from the group and for sprint 1, he gave us different user stories to complete before the end of the sprint.
 #### daily Scrum
 Hype-Beast — 08/15/2022
@@ -87,6 +92,8 @@ SINGO T — 08/16/2022
 Gravy — 08/16/2022
 Meeting the client and finding out about the user stories, researching on the platforms that are to be used.
 
+<p align="center"> Date: 17 August 2022 </p>
+
 Phidane — 08/17/2022
 * Singo and I tried to push to git today I left him in the process 
 * Tomorrow I will continue pushing and choose one user story to start working on it
@@ -96,6 +103,9 @@ SINGO T — 08/17/2022
 * @everyone I finally managed to make a initial push under the branch named Singo
 Hype-Beast — 08/17/2022
 * Researching about React JS, finding ways to deal with creating a homepage (one of the user stories) using React JS, I didn't find solutions to the problem but I am still finding ways to deal with it.
+
+<p align="center"> Date: 18 August 2022 </p>
+
 Phidane — 08/18/2022
 * I didn't manage to do much do but I am hoping to continue tomorrow I am still having a PC issue
 SINGO T — 08/18/2022
@@ -103,6 +113,7 @@ SINGO T — 08/18/2022
 Hype-Beast — 08/18/2022
 * @everyone I've been looking at the configuration error that came to light when @SINGO T mentioned it and I was looking at ways to do Homepage.
 
+<p align="center"> Date: 19 August 2022 </p>
 
 Gravy — 08/19/2022
 Didnt do anything project related today, but will hopefully tomorrow
@@ -114,6 +125,7 @@ phidane — 08/19/2022
 I didn't manage to do anything today and tomorrow I don't do school work 
 I will continue on Sunday
 
+<p align="center"> Date: 22 August 2022 </p>
 
 SINGO T — 08/22/2022
 @everyone I set a new repository, please accept the invite if you haven't 🙏👍
@@ -121,6 +133,8 @@ Hype-Beast — 08/22/2022
 @everyone I researched about the user story of homepage.
 phidane — 08/22/2022
 I managed to join the repo 
+
+<p align="center"> Date: 23 August 2022 </p>
 
 Gravy — 08/23/2022
 Sorry guys for checking up late, so accepted github invitation, plan to ask when does everyone plan to meet soon so we can assign duties to complete since we only have 2 weeks
@@ -134,6 +148,7 @@ SINGO T — 08/23/2022
 @everyone I added a circle ci badge
 Hype-Beast — 08/23/2022
 
+<p align="center"> Date: 24 August 2022 </p>
 
 Can you be able to do so with the main branch?
 SINGO T — 08/24/2022
@@ -157,6 +172,8 @@ i did you must also do like wise
 Hype-Beast — 08/24/2022
 I will
 
+<p align="center"> Date: 25 August 2022 </p>
+
 phidane — 08/25/2022
 i am done with the login and register page whats left is to navigate between them and also connecting to the database i will push as soon as i finish that
 SINGO T — 08/25/2022
@@ -176,6 +193,7 @@ Committing, pushing and pulling.
 Hype-Beast — 08/25/2022
 Can someone please do it in the meanwhile, am kinda occupied.
 
+<p align="center"> Date: 26 August 2022 </p>
 
 Gravy — 08/26/2022
 Anyone that's free and can help me with pushing and pulling? So that I can start working on pages, also for the database, @⁨Khano Phidane⁩ suggested mysql and wits-server, if he feels confident about it I'm ok with that💯, but we obviously need to communicate and be explained on how to access the data tables also, for instance when we tried connecting to git we went on "decoded-shopping" instead of "decoded" which resulted in us losing a lot of time since we couldn't see other branches that we could've used to start working, i think it would be best we all be there when the database is implemented so we can decide what attributes to add and most importantly how it works, so we don't get confused and waste time trying to figure it out when we need to use it
@@ -185,11 +203,14 @@ I'll try to find a solution to the matter at hand
 SINGO T — 08/26/2022
 I was haven't done much
 
+<p align="center"> Date: 27 August 2022 </p>
 
 Hype-Beast — 08/27/2022
 @everyone I was with @Gravy today and we managed to have code coverage that is at 15% currently and pushed it to main branch.
 Ok guys (ROUGHLY) think this what our tables require for this sprint, do we want to assign who works on implementation of tables? Also feel free enquire about any attributes that might be missing
 So today me and @Hype-Beast met again, figured we were on the wrong repository the whole time💔, met with @SINGO T as well briefly, got the updated project files working and seen where we stand, intend to work on the homepage which I've assigned myself to on Taiga
+
+<p align="center"> Date: 29 August 2022 </p>
 
 Gravy — 08/29/2022
 Here the List table, obviously the list_id would be first Primary Key
@@ -204,16 +225,19 @@ Please people that have assigned them selves to do front end please do so so tha
 Hype-Beast — 08/29/2022
 Am sorry for not working on my part, been focusing on wrong things for quite some time. I'll do my part.
 
+<p align="center"> Date: 30 August 2022 </p>
 
 Hype-Beast — 08/30/2022
 @everyone i have been working on the homepage task and having no luck with it so far but I am still gonna try and get some help with it.
 
+<p align="center"> Date: 31 August 2022 </p>
 
 Hype-Beast — 08/31/2022
 @everyone, I have pulled from the main branch and have been trying to run the program but it gives me an error, today, I was focused on finding the solution to this problem but not appears. I will start working on a separate project to do Homepage then I'll ask for help to join it with the project.
 Gravy — 08/31/2022
 started with homepage
 
+<p align="center"> Date: 1 September 2022 </p>
 
 phidane — 09/01/2022
 @Gravy and @Hype-Beast  who is doing homepage between you two because everyone seems to be doing homepage
@@ -228,6 +252,7 @@ phidane — 09/01/2022
 SINGO T — 09/01/2022
 @everyone I'm setting up the database
 
+<p align="center"> Date: 2 September 2022 </p>
 
 Gravy — 09/02/2022
 Image
@@ -235,6 +260,7 @@ Homepage, will push to my branch
 SINGO T — 09/02/2022
 @Gravy  The push went well, can you please go to git hub and copy the content of the Readme and replace your readme file with it so tbat we don't lose the continuous integration stuffs
 
+<p align="center"> Date: 5 September 2022 </p>
 
 Hype-Beast — 09/05/2022
 @everyone, today I've been working on location and still trying to fix the issues that have are arising from the code. I also wanted to mention that the meeting is gonna be at 20:30 tomorrow.
@@ -249,6 +275,7 @@ Seems to be appearing on my side as well, @Gravy and @phidane, what is happening
 SINGO T — 09/05/2022
 I solved it i will push the working project now
 
+<p align="center"> Date: 6 September 2022 </p>
 
 Gravy — 09/06/2022
 Guys I currently have loadshedding 
@@ -265,6 +292,7 @@ Yes
 Gravy — 09/06/2022
 Yup
 
+<p align="center"> Date: 7 September 2022 </p>
 
 SINGO T — 09/07/2022
 I have just finished making the wishlist to work with tbe buttons on shopping list
@@ -274,11 +302,11 @@ SINGO T — 09/07/2022
 Hype-Beast — 09/07/2022
 Ohk I will do so, sorry for not communicating for the past day @everyone, I have been busy with other matters outside of the project.
 
-#### sprint review
+<h2> Sprint Review </h2>
 * we met with the client and showed him the work we did for this sprint
 ####  sprint retrospective
 we met and discussed about issues regarding lack of communication when dealing with an issue and the problems of time management, the other problems that were raised are of people not doing their work in time.
 
-#### backlog refinement 
-we must change the backlog with respect to the new user stories that we were given. We are dividing the tasks by sprints.
+<h2> Backlog Refinement </h2>
+We must change the backlog with respect to the new user stories that we were given. We are dividing the tasks by sprints.
 
