@@ -1,16 +1,16 @@
-# **Overview**
+<h2> Overview </h2>
 
 This project is a shopping list website application, where user's can create, login and be able to manipulate things on their account.
 
-# **DeCoded Shopper**
+<h2> DeCoded Shopper </h2>
 
 DeCoded Shopper is a web application where users can register, login and be able to add products to their wish-list. Users have a profile page, can logout of the website and can be able to see the total price of the items on wish-list.
 
-# **High level overview**
+<h2> High Level Overview </h2>
 
-### Sprint 3
+<h2> Sprint 3 </h2>
 
-**User stories**
+<h3> User stories </h3>
 
 <h4><strong> Sprint 3: User Story </strong></h4> <figure class="table">
 
@@ -24,6 +24,8 @@ US-5 | As a user, I can see recommendations on my account of items that are with
 
 </figure>
 
+<hr>
+
 <figure class = "table">
 
 Identifier | User Acceptance Test
@@ -36,17 +38,17 @@ US-5 | Given i am a returning user i must be able to see recommendation of item 
 
 </figure>
 
-## High Level Architecture
+<h2> High Level Architecture </h2>
 
 The shopping list user interface provides buttons and input forms which allow the user to register and log into the webpages and the database. Important information is kept (such as password, email, full name and phone number) so that it is easy to resend the information to the user and also them remembering their details.  For each interaction or request made by the user, the front-end communicates with the back-end through a firebase database and makes appropriate queries, depending on whether the query was successful or not, the back-end provides feedback to the front-end by showing the new page or rather staying on that page.
 
 ![HighLevelArchitecture](https://user-images.githubusercontent.com/101892631/195177794-65e3240d-e803-4b46-bcbd-9eb93fc136bf.png)
 
-## Activity Diagram
+<h2> Activity Diagram </h2>
 
 ![Activity_Diagram](https://user-images.githubusercontent.com/101892631/195178488-395b8d1c-59d3-484a-98e2-8e91e0c6af2c.png)
 
-## State Machine Diagram
+<h2> State Machine Diagram </h2>
 
 ![Statemachine](https://user-images.githubusercontent.com/101892631/195178682-10ac129f-6c56-4b85-8e12-d581807d8a63.png)
 
