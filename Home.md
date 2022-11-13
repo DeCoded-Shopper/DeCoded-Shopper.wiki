@@ -49,7 +49,7 @@ The user interacts with the shopping list user interface by providing inputs in 
 
 
 <h2> Activity diagram </h2>
-![image](https://user-images.githubusercontent.com/70763506/189345638-0d8b141e-a770-48dd-9ce2-2fa071d971ec.png)
+![189345638-0d8b141e-a770-48dd-9ce2-2fa071d971ec](https://user-images.githubusercontent.com/101892631/201547698-800a532f-c9e7-46ec-8910-f31323b5ff0b.png)
 
 <h2> State machine diagram </h2>
 
