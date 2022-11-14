@@ -39,46 +39,38 @@ US-3 | Given the wish-list has items the names of the items must be centred when
 The shopping list user interface provides buttons and input forms which allow the user to register and log into the webpages and the database. Important information is kept (such as password, email, full name and phone number) so that it is easy to resend the information to the user and also them remembering their details.  For each interaction or request made by the user, the front-end communicates with the back-end through a firebase database and makes appropriate queries, depending on whether the query was successful or not, the back-end provides feedback to the front-end by showing the new page or rather staying on that page.
 
 
-
 ![Diagram1](https://user-images.githubusercontent.com/101892631/198408038-52f61d39-6248-4cb9-9fbd-98452245b64b.svg)
 
 <h2 align="center"> Activity Diagram </h2>
-***
 
 ![Diagram2](https://user-images.githubusercontent.com/101892631/198408077-c5572191-360b-42d5-a1be-f7d0ce653e25.png)
 
 <h2 align="center"> State Machine Diagram </h2>
-***
 
 ![State](https://user-images.githubusercontent.com/101892631/198581393-33594715-3ae9-4e54-a85d-80d3209eddc4.png)
 
 <h2 align="center"> Sequence Diagram </h2>
-***
 
 ![Diagram3](https://user-images.githubusercontent.com/101892631/198408138-2fddf98e-e343-406b-ae35-daf13458ba0a.png)
 
 <h2 align="center"> Deployment Diagram </h2>
-***
 
 ![Diagram4](https://user-images.githubusercontent.com/101892631/198408154-a567abb8-ba7c-43e3-ada1-a82a4cde7f23.png)
 
 <h2 align="center"> Component Diagram </h2>
-***
 
 ![Diagram5](https://user-images.githubusercontent.com/101892631/198408180-e5ace7cc-f5b5-4822-aae0-62b5d6d2860f.png)
 
 <h2 align="center"> Class Diagram </h2>
-***
 
 ![Class_Diagram](https://user-images.githubusercontent.com/101892631/198581138-634e9a25-f161-44fb-a62c-2a90e7481ad3.png)
 
 <h2 align="center"> User case </h2>
-***
 
 ![Diagram6](https://user-images.githubusercontent.com/101892631/198408208-fd741318-b40e-4013-a794-9550dc66ecb8.png)
 
 <h2 align="center"> ERD Diagram </h2>
-***
+
 ![ERD Diagram](https://user-images.githubusercontent.com/101892631/198574460-b3a19549-a2c2-4312-b7b6-2ca447ef1ae7.png)
 
 <h3 align="center"> <u> <b> Proof of Scrum </b> </u> </h3>
