@@ -16,7 +16,7 @@ US-5 | As a user, I want to be able to search for a product.
 
 </figure>
 
-<hr>
+<Hr>
 
 <h3> User Acceptance Test </h3>
 
