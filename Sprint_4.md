@@ -16,9 +16,9 @@ DeCoded Shopper is a website where users can register, login and be able to add 
 
 Identifier | User Story
 -- | --
-US-1 | As a user,i must be able to see price when i am in the home page
-US-2 | As a user,i must be able to see short products name in the wishlist
-US-3 | As a user,i must be able to see centred names in the wishlist 
+US-1 | As a user, I must be able to see price when I am in the home page
+US-2 | As a user, I must be able to see short products name in the wish-list
+US-3 | As a user, I must be able to see centered names in the wish-list 
 
 </figure>
 
