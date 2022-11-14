@@ -30,7 +30,7 @@ US-4 | As a user, there should be able to add items to the cart and view my cart
 
 </figure>
 
-<Hr>
+<hr>
 
 <figure class="table">
 
@@ -45,10 +45,11 @@ US-4 | As a user, I can see the items on my cart in the wish-list.
 
 <h2> High Level Architecture </h2>
 
+<p>
 The user interacts with the shopping list user interface by providing inputs in the form of typing and pressing (sign up and logging in) and entering data into forms (username and password(s)). For each interaction or request made by the user, the front-end communicates with the back-end through a web-server and makes appropriate queries, depending on whether the query was successful or not, the back-end provides feedback to the front-end then shown to the user.
+</p>
 
 ![image](https://user-images.githubusercontent.com/70763506/189342961-63387820-0e6e-470e-a266-6cf084ec9845.png)
-
 
 <h2> Activity diagram </h2>
 
@@ -74,6 +75,15 @@ The user interacts with the shopping list user interface by providing inputs in 
 
 ![Class](https://user-images.githubusercontent.com/101892631/189416051-fa32cd65-2a70-4271-8fd3-5242a513eefa.png)
 
+<h2> User Case </h2>
+
+![User-Case](https://user-images.githubusercontent.com/101892631/201640584-ed9c6d5f-6eb1-41ae-9bf7-9e1696ae6055.jpeg)
+
+<h2> ERD Diagram </h2>
+
+![ERD-Diagram](https://user-images.githubusercontent.com/101892631/201640601-a44a8e30-1472-4b88-8024-ee72fd30e68a.png)
+
+<hr>
 
 <h2 align = "center"> Proof of scrum </h2>
 
@@ -84,8 +94,13 @@ The user interacts with the shopping list user interface by providing inputs in 
 We met our client, Mr Rotondwa he briefed us about the project, what he is expecting from the group and for sprint 1, he gave us different user stories to complete before the end of the sprint.
 
 <h2> Daily Scrum </h2>
+
+<p align="center"> Date: 15 August 2022 </p>
+
 Hype-Beast — 08/15/2022
 * Group introduction.
+
+<p align="center"> Date: 16 August 2022 </p>
 
 Phidane — 08/16/2022
 Taiga and Github setup.
@@ -307,7 +322,8 @@ Hype-Beast — 09/07/2022
 Ohk I will do so, sorry for not communicating for the past day @everyone, I have been busy with other matters outside of the project.
 
 <h2> Sprint Review </h2>
-* we met with the client and showed him the work we did for this sprint
+
+We met with the client and showed him the work we did for this sprint
 
 <h2> Sprint Retrospective </h2>
 
