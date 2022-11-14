@@ -125,5 +125,3 @@ Mohammed focused on categories user story while Sizwe was trying to do a landing
 <h3> Sprint Retrospective </h3>
 
 * The group members met and discussed on WhatsApp on the 29 of September to discuss about the issues that were happening during sprint 2. It was discussed on solutions to this issue of communication and not having common ground as members of the same group.
-
-<h3> Backlog Refinement </h3>
