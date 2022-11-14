@@ -1,10 +1,10 @@
 <h1 align = "center"> Welcome to the DeCoded-Shopper wiki! </h3>
 
-# Overview
+<h2> Overview </h2>
 
 This project involves creating a web application where users can create and have access to their wish list.
 
-## DeCoded Shopper
+<h2> DeCoded Shopper </h2>
 
 DeCoded Shopper is a web application that users can register, login and add their location. Users can be able to view the product available on the web and add them to a wish-list and be able to view the wish-list.
 
@@ -30,6 +30,8 @@ US-4 | As a user, there should be able to add items to the cart and view my cart
 
 </figure>
 
+<Hr>
+
 <figure class="table">
 
 Identifier | User Acceptance Test
@@ -49,6 +51,7 @@ The user interacts with the shopping list user interface by providing inputs in 
 
 
 <h2> Activity diagram </h2>
+
 ![189345638-0d8b141e-a770-48dd-9ce2-2fa071d971ec](https://user-images.githubusercontent.com/101892631/201547698-800a532f-c9e7-46ec-8910-f31323b5ff0b.png)
 
 <h2> State machine diagram </h2>
@@ -78,8 +81,9 @@ The user interacts with the shopping list user interface by providing inputs in 
 
 <p align="center"> Date: 16 August 2022 </p>
 
-* We met our client, Mr Rotondwa he briefed us about the project, what he is expecting from the group and for sprint 1, he gave us different user stories to complete before the end of the sprint.
-#### daily Scrum
+We met our client, Mr Rotondwa he briefed us about the project, what he is expecting from the group and for sprint 1, he gave us different user stories to complete before the end of the sprint.
+
+<h2> Daily Scrum </h2>
 Hype-Beast — 08/15/2022
 * Group introduction.
 
@@ -304,9 +308,12 @@ Ohk I will do so, sorry for not communicating for the past day @everyone, I have
 
 <h2> Sprint Review </h2>
 * we met with the client and showed him the work we did for this sprint
-####  sprint retrospective
-we met and discussed about issues regarding lack of communication when dealing with an issue and the problems of time management, the other problems that were raised are of people not doing their work in time.
+
+<h2> Sprint Retrospective </h2>
+
+We met and discussed about issues regarding lack of communication when dealing with an issue and the problems of time management, the other problems that were raised are of people not doing their work in time.
 
 <h2> Backlog Refinement </h2>
+
 We must change the backlog with respect to the new user stories that we were given. We are dividing the tasks by sprints.
 
