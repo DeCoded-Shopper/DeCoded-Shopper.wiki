@@ -80,25 +80,25 @@ The shopping list user interface provides buttons and input forms which allow th
 ![ERD Diagram](https://user-images.githubusercontent.com/101892631/198574460-b3a19549-a2c2-4312-b7b6-2ca447ef1ae7.png)
 
 
-## <u> <b> Proof of Scrum </b> </u>
+<h3 align="center"> <u> <b> Proof of Scrum </b> </u> </h3>
 
-### <u> Sprint Planning </u>
+<h3 align="center"> <u> Sprint Planning </u> </h3>
 
-<u> Date: 13 October 2022 </u>
+<h3 align="center"> <u> Date: 13 October 2022 </u> </h3>
 
 * We met our client, Mr Rotondwa and he briefed us about the project, what he is expecting from the group, what he has been impressed with regarding previous sprints and also what he expects for sprint 4. He gave us 3 user stories to complete we had to include the prices in the home screen and also reduce the name of the products in the wishlist and centering the names before the 22nd of October.
 
-### <b> Daily Scrum </b>
+<h3> <b> Daily Scrum </b> </h3>
 
-<u> 14/10/2022 </u>
+<h3 align="center"> <u> 14/10/2022 </u> </h3>
 
 We had a sprint retrospective about what had to be changed for better progress regarding the group and what we lacked in the previous sprint, which lead to us losing grades. and each member in the group was choose which user story they will focus on
 
-<u> 17/10/2022 </u>
+<h3 align="center"> <u> 17/10/2022 </u> </h3>
 
-we did a daily report on the progress each member made due to the work load the was no must of work done on this day
+We did a daily report on the progress each member made due to the work load the was no must of work done on this day
 
-<u> 18/10/2022 </u>
+<h3 align="center"> <u> 18/10/2022 </u> </h3>
 
 we met on Whatsapp and each member gave a report on where they were with their uses-stories Khano managed to display the price but they some where giving wrong prices so he had to go and debug Tshavha was trying to reduce the names of the products in a meanful way some names were not making sense and sizwe and mo managed to centre the names but the where waiting on tshavha to make it perfect
 
