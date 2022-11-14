@@ -52,93 +52,94 @@ The shopping list user interface provides buttons and input forms which allow th
 
 ![Statemachine](https://user-images.githubusercontent.com/101892631/195178682-10ac129f-6c56-4b85-8e12-d581807d8a63.png)
 
-## Sequence Diagram
+<h2> Sequence Diagram </h2>
 
 ![Sequence_Diagram](https://user-images.githubusercontent.com/101892631/195178770-d7ab3f47-2032-485d-a575-4eb876e51c7c.png)
 
-## Deployment Diagram
+<h2> Deployment Diagram </h2>
 
 ![DeploymentDiagram](https://user-images.githubusercontent.com/101892631/195179290-af0c8938-0448-4b9f-8fe5-97bf0ac86c6b.png)
 
-## Component Diagram
+<h2> Component Diagram </h2>
 
 ![DBdiagram](https://user-images.githubusercontent.com/101892631/195179628-ec033a40-8e4d-4312-822c-4799360d4623.png)
 
-### Class Diagram
+<h2> Class Diagram </h2>
 
 ![189416051-fa32cd65-2a70-4271-8fd3-5242a513eefa](https://user-images.githubusercontent.com/101892631/195902618-3f23a6d4-3e80-4190-b769-3579ea493c8c.png)
 
-### User case
+<h2> User case </h2>
 
 ![192811148-96d32b04-10d2-4d48-ac51-68d63fca07f3](https://user-images.githubusercontent.com/101892631/195902625-4419c889-b504-4930-a057-4e5da9ffa108.jpeg)
 
-### ERD Diagram
+<h2> ERD Diagram </h2>
 
 ![192811993-dd92d3f6-ab87-4be1-bf50-b4f36c461f89](https://user-images.githubusercontent.com/101892631/195902639-3aec3cdb-e3a3-4e21-9a3e-2d473dd02606.png)
 
 
-## Proof of Scrum
+<h2 align="center"> Proof of Scrum </h2>
 
-### Sprint Planning
+<h2> Sprint Planning </h2>
 
-Date: 29 September 2022
+
+<p align="center"> Date: 29 September 2022 </p>
 
 * We met our client, Mr Rotondwa and he briefed us about the project, what he is expecting from the group, what he has been impressed with regarding previous sprints and also what he expects for sprint 3. He gave us 5 user stories to complete before the 11th of October.
 
-### Daily Scrum
+<h3> Daily Scrum </h3>
 
-29/09/2022
+<p align="center"> Date: 29 September 2022 </p>
 
 We had a sprint retrospective about what had to be changed for better progress regarding the group and what we lacked in the previous sprint, which lead to us losing grades.
 
-30/09/2022
+<p align="center"> Date: 30 September 2022 </p>
 
 Issuing out user stories to all the group members.
 
-2/10/2022
+<p align="center"> Date: 2 October 2022 </p>
 
 Singo and Khano researched about firebase database so that they can implement more products rather than the limited amount of 20.
 
-3/10/2022
+<p align="center"> Date: 3 October 2022 </p>
 
 Mohammed started his user story of centering products on wish-list and was able to finish it on that very day.
 
-4/10/2022
+<p align="center"> Date: 4 October 2022 </p>
 
 Singo and Khano started looking into the user story of recommendation.
 
-5/10/2022
+<p align="center"> Date: 5 October 2022 </p>
 
 Mohammed and Sizwe tried finding solutions to finding the total of the products' prices on wish-list. Mohammed added icons for removing an item and a button for removing all items.
 
-7/10/2022
+<p align="center"> Date: 7 October 2022 </p>
 
 Singo and Khano were researching on testing and finding ways to balance the user stories with test cases.
 
-8/10/2022
+<p align="center"> Date: 8 October 2022 </p>
 
 Mohammed implemented the logout button.
 
-9/10/2022
+<p align="center"> Date: 9 October 2022 </p>
 
 Sizwe has been researching and implementing possible solutions with the issue of summation on wish-list but ended up raising the point of it being an issue on Taiga.
 
-10/10/2022
+<p align="center"> Date: 10 October 2022 </p>
 
 Singo, Khano and Mohammed were trying to implement the summation issue together, Sizwe focused on documenting data that was present. Singo and khano finished all user stories.
 
-11/10/2022
+<p align="center"> Date: 2 October 2022 </p>
 
 Singo and Khano focused on testing.
 
-### sprint review
+<h3> Sprint Review </h3>
 
 We met with the client on the 11/10/2022 and showed him the progress we have made on the project, he showed being impressed with the work done.
 
-### sprint retrospective
+<h3> Sprint Retrospective </h3>
 
-we met and spoke on the topic of things that we could improve on for our last sprint and we came to the decision of working on time.
+We met and spoke on the topic of things that we could improve on for our last sprint and we came to the decision of working on time.
 
-### backlog refinement
+<h3> Backlog Refinement </h3>
 
-we met and made some changes in the backlog to the in coming sprint
+We met and made some changes in the backlog to the in coming sprint.
