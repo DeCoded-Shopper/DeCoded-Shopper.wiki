@@ -39,6 +39,7 @@ The user interacts with the shopping list user interface by providing inputs in 
 ![High_Level_Architecture drawio](https://user-images.githubusercontent.com/101892631/192809848-b899dcac-d306-4b02-956d-86e7aa09701e.png)
 
 <h2> Activity diagram </h2>
+
 ![image](https://user-images.githubusercontent.com/70763506/189345638-0d8b141e-a770-48dd-9ce2-2fa071d971ec.png)
 
 <h2> State Machine diagram </h2>
